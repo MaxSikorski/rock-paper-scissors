@@ -16,6 +16,11 @@
       <div class="tally"><span class="label">Robot</span><span id="score-robot">0</span></div>
     </header>
 
+    <section class="wallet">
+      <div class="balance-box"><span class="label">Points</span><span id="balance">1,000</span></div>
+      <button id="topup" class="btn small">+ Top Up</button>
+    </section>
+
     <section class="preview" id="preview-wrap">
       <video id="video" class="preview-video" playsinline muted></video>
       <div class="cam-off" id="cam-off">Camera off</div>
@@ -41,13 +46,29 @@
       </div>
     </section>
 
+    <div class="bet-row">
+      <span class="bet-label">Bet</span>
+      <button class="bet-chip active" data-bet="10">10</button>
+      <button class="bet-chip" data-bet="50">50</button>
+      <button class="bet-chip" data-bet="100">100</button>
+    </div>
+
     <footer class="controls">
       <button id="play" class="btn primary" disabled>Play</button>
       <button id="reset" class="btn">Reset</button>
       <button id="camera-toggle" class="btn" disabled>Camera: Off</button>
     </footer>
-    <p class="hint" id="hint">Turn on your camera, then Play. Everything runs in your browser — no video is uploaded anywhere.</p>
+    <p class="hint" id="hint">Turn on your camera, pick a bet, then Play. It's all fake points for fun — everything runs in your browser and no video is uploaded.</p>
+
+    <section class="log-wrap">
+      <div class="log-title">History</div>
+      <div class="log" id="log"></div>
+    </section>
   </main>
+
+  <canvas id="confetti"></canvas>
+  <div id="flash"></div>
+  <div id="emoji-layer"></div>
   <script type="module" src="app.js"></script>
 </body>
 </html>
