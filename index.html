@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock Paper Scissors — Robotic Hand</title>
+  <meta name="theme-color" content="#000000">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+  <main class="stage">
+    <header class="score">
+      <div class="tally"><span class="label">You</span><span id="score-you">0</span></div>
+      <div class="round" id="round">Round —</div>
+      <div class="tally"><span class="label">Robot</span><span id="score-robot">0</span></div>
+    </header>
+
+    <section class="preview" id="preview-wrap">
+      <video id="video" class="preview-video" playsinline muted></video>
+      <div class="cam-off" id="cam-off">Camera off</div>
+      <div class="status" id="status">
+        <span class="status-dot off" id="status-dot"></span>
+        <span class="glyph" id="detected-glyph">—</span>
+        <span class="status-label" id="status-label">off</span>
+      </div>
+    </section>
+
+    <section class="arena">
+      <div class="hand-card">
+        <div class="hand-label">You</div>
+        <div class="move" id="move-you">—</div>
+      </div>
+      <div class="center">
+        <div class="count" id="count"></div>
+        <div class="message" id="message">Loading…</div>
+      </div>
+      <div class="hand-card">
+        <div class="hand-label">Robot</div>
+        <div class="move" id="move-robot">—</div>
+      </div>
+    </section>
+
+    <footer class="controls">
+      <button id="play" class="btn primary" disabled>Play</button>
+      <button id="reset" class="btn">Reset</button>
+      <button id="camera-toggle" class="btn" disabled>Camera: Off</button>
+    </footer>
+    <p class="hint" id="hint">Turn on your camera, then Play. Everything runs in your browser — no video is uploaded anywhere.</p>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
