@@ -55,7 +55,7 @@ function renderStatus() {
   const g = el("detected-glyph");
   if (cameraOn) {
     el("cam-off").style.display = "none";
-    video.style.display = "";
+    video.style.display = "block"; // explicit; "" would fall back to the CSS display:none
     dot.className = "status-dot on";
     el("status-label").textContent = "live";
     g.style.display = "";
